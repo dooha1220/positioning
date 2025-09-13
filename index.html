@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>CSS Positioning Example</title>
+  <style>
+    div {
+      margin: 10px;
+      padding: 10px;
+      width: 250px;
+    }
+
+    div.static {
+      position: static; /* default */
+      border: 3px solid #73AD21;
+    }
+
+    div.relative {
+      position: relative;
+      left: 100px;
+      border: 3px solid #73AD21;
+    }
+
+    div.absolute {
+      position: absolute;
+      left: 50px;
+      border: 3px solid blue;
+    }
+
+    div.fixed {
+      position: fixed;
+      top: 0;
+      right: 20px;
+      width: 200px;
+      border: 3px solid red;
+      background: #fff;
+    }
+
+    div.sticky {
+      position: sticky;
+      top: 10px;
+      border: 3px solid orange;
+      background: #f9f9f9;
+    }
+  </style>
+</head>
+<body>
+  <h2>CSS Positioning Demo</h2>
+
+  <div class="static">
+    This div has <b>static</b> positioning (default).
+  </div>
+
+  <div class="relative">
+    This div has <b>relative</b> positioning.
+    <div class="absolute">
+      This div has <b>absolute</b> positioning inside relative div.
+    </div>
+  </div>
+
+  <div class="sticky">
+    This div has <b>sticky</b> positioning. It will stick while scrolling.
+  </div>
+
+  <div class="fixed">
+    This div has <b>fixed</b> positioning. It stays fixed on screen.
+  </div>
+
+  <!-- Add scrollable content -->
+  <p>
+    Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed commodo, 
+    magna at vehicula laoreet, risus ligula ultrices ligula, nec tempor 
+    arcu nisl at sapien. 
+  </p>
+  <p>
+    Scroll down to see sticky in action. Keep scrolling...  
+  </p>
+
+  <p>
+    Donec ut lorem nec sapien varius dapibus. Suspendisse potenti. 
+    Integer tincidunt lacus ac libero euismod, vitae blandit justo aliquet.
+  </p>
+  <p>
+    More dummy text... Keep scrolling to see sticky effect.
+  </p>
+  <p>
+    Even more dummy content. Sticky element will stop at its container’s limit.
+  </p>
+</body>
+</html>
